@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Сервис доставки</string>
+    <string name="osmdroid_config">OSMDroid Config</string>
+</resources>
